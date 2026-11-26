@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4ef">
+    <meta name="description" content="빛과 풍경을 기록하는 사진가 윤의 포트폴리오.">
+    <title>YUN — 사진으로 기록한 장면들</title>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#" aria-label="YUN 홈">YUN<span> / PHOTOGRAPHY</span></a>
+      <a class="about-link" href="#about">작가 소개 <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">빛이 머문 자리, 그 순간의 기록</p>
+        <h1 id="page-title">천천히 바라본<br><span>세상의 풍경.</span></h1>
+        <div class="intro-bottom">
+          <p>여행과 일상 사이에서 만난 장면을 사진으로 기록합니다.<br>오래 바라볼수록 선명해지는 순간들을 모았습니다.</p>
+          <span class="edition">사진 아카이브 <span aria-hidden="true">—</span> 2024—2026</span>
+        </div>
+      </section>
+
+      <section class="gallery-section" aria-labelledby="gallery-title">
+        <div class="gallery-heading">
+          <div>
+            <p class="eyebrow">SELECTED WORKS</p>
+            <h2 id="gallery-title">사진 모음 <span id="photo-count"></span></h2>
+          </div>
+          <div class="sort-controls" role="group" aria-label="사진 정렬">
+            <button type="button" class="sort-button is-active" data-sort="newest" aria-pressed="true">최신순</button>
+            <span aria-hidden="true">/</span>
+            <button type="button" class="sort-button" data-sort="title" aria-pressed="false">제목순</button>
+          </div>
+        </div>
+        <div class="photo-grid" id="photo-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="about" id="about">
+        <p class="eyebrow">A NOTE FROM THE PHOTOGRAPHER</p>
+        <div class="about-content">
+          <h2>익숙한 풍경도<br>다시 보면 새롭습니다.</h2>
+          <p>안녕하세요, 사진가 윤입니다. 낯선 곳의 풍경과 익숙한 일상의 빛을 담습니다. 이곳은 제가 천천히 모아온 장면들의 작은 아카이브입니다.</p>
+        </div>
+        <a class="contact-link" href="mailto:hello@example.com">작업 문의하기 <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark" href="#">YUN<span> / PHOTOGRAPHY</span></a>
+      <p>© <span id="current-year"></span> YUN. 모든 사진의 저작권은 작가에게 있습니다.</p>
+      <a href="#page-title" class="back-to-top">맨 위로 ↑</a>
+    </footer>
+
+    <dialog class="lightbox" id="lightbox" aria-label="사진 크게 보기">
+      <button type="button" class="lightbox-close" aria-label="닫기">×</button>
+      <img class="lightbox-image" src="" alt="">
+      <div class="lightbox-caption"><span class="lightbox-title"></span><span class="lightbox-meta"></span></div>
+    </dialog>
+  </body>
+</html>
